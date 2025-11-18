@@ -1,13 +1,13 @@
 ![img](assets/banner.jpg)
 
-<img src='assets/logo.jpg' style='zoom: 200%;' align=left />
-<font size=''><b>Hidden Digits</b></font>
+<img src='assets/logo.jpg' style='zoom: 200%;' align=left /><font 
+size='15'><b>Hidden Digits</b></font>
 
-17<sup>th</sup> November 2025
-Prepared By: Aryan
-Challenge Author(s): Aryan
-                                    Difficulty: <font color=orange>Medium</font>
-                              Classification: Official
+17<sup>th</sup> November 2025  
+Prepared By: Aryan  
+Challenge Author(s): Aryan  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Difficulty: <font color=orange>Medium</font>  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Classification: Official
 
 ---
 
@@ -129,4 +129,5 @@ hackcubes{X9f2T_r3vA7QpZ1_m0rPh3dByBit5}
 * **strings (Linux)** Extracting hidden text from the image
 * **CyberChef** Decimal-to-ASCII conversion
 * **ASCII Table** Validation of character codes
+
 
